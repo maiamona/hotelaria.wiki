@@ -1,0 +1,1 @@
+![alt text](https://github.com/maiamona/Angular_avancado/blob/master/src/assets/celular.jpg?raw=true)
