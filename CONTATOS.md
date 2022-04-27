@@ -1,0 +1,1 @@
+![alt text](https://github.com/maiamona/hotelaria/blob/master/src/assets/hotelaria4.PNG?raw=true)
