@@ -1,1 +1,1 @@
-![alt text](https://github.com/maiamona/Angular_avancado/blob/master/src/assets/celular.jpg?raw=true)
+![alt text](https://github.com/maiamona/hotelaria/blob/master/src/assets/hotelaria.PNG?raw=true)
